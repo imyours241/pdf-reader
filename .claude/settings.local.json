@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:mvnrepository.com)",
+      "WebFetch(domain:developers.google.com)",
+      "WebFetch(domain:search.maven.org)",
+      "WebFetch(domain:github.com)",
+      "Bash(chmod +x /Users/imyours241/Projects_claude/pdf_reader/gradlew)",
+      "Bash(java -version)",
+      "Read(//usr/local/lib/**)",
+      "Read(//Users/imyours241/Library/**)",
+      "Bash(echo ANDROID_HOME=$ANDROID_HOME)",
+      "Bash(echo JAVA_HOME=$JAVA_HOME)",
+      "Bash(brew --version)",
+      "Read(//opt/homebrew/opt/**)",
+      "Bash(\"/Applications/Android Studio.app/Contents/jbr/bin/java\" -version)",
+      "Bash(\"/Applications/Android Studio.app/Contents/jbr/Contents/Home/bin/java\" -version)",
+      "Bash(curl -sL \"https://raw.githubusercontent.com/gradle/gradle/v8.6.0/gradle/wrapper/gradle-wrapper.jar\" -o /Users/imyours241/Projects_claude/pdf_reader/gradle/wrapper/gradle-wrapper.jar)",
+      "Bash(JAVA_HOME=\"/Applications/Android Studio.app/Contents/jbr/Contents/Home\" ANDROID_HOME=\"/Users/imyours241/Library/Android/sdk\" ./gradlew assembleDebug)",
+      "Bash(curl -sL \"https://raw.githubusercontent.com/gradle/gradle/v8.6.0/gradlew\" -o /Users/imyours241/Projects_claude/pdf_reader/gradlew)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Build directories
+build/
+.gradle/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# IntelliJ IDEA / Android Studio
+*.iml
+.idea/
+*.ipr
+*.iws
+
+# OS Files
+.DS_Store
+Thumbs.db
